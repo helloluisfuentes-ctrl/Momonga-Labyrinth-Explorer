@@ -1,0 +1,43 @@
+Exploradores del Laberinto Perdido
+Titulo de busqueda: test9
+
+Tipo de busqueda: search all
+
+Mapa original:
+############
+#E...#.....#
+###.#X.##T.#
+#...#X..#..#
+#.#####.#X##
+#.....#.#..#
+#.###.#.#T##
+#.#T#.#....#
+#.#.#.####.#
+#...#......#
+###X######S#
+############
+
+
+Mapa de pasos:
+############
+#1121#22232#
+###1##2##22#
+#111##22#22#
+#1#####2####
+#22222#2#32#
+#1###2#2#2##
+#1#1#2#2232#
+#1#1#2####2#
+#111#222224#
+##########2#
+############
+
+
+Tesoros_totales: 3
+Tesoros_encontrados: 3
+
+Posiciones de tesoros encontrados:
+[(6, 9), (2, 9), (7, 3)]
+
+Resultados: 
+All 3 were found succesfully

@@ -1,0 +1,43 @@
+Exploradores del Laberinto Perdido
+Titulo de busqueda: resultadosss
+
+Tipo de busqueda: search all
+
+Mapa original:
+############
+#E...#.....#
+###.#..##T.#
+#...#...#..#
+#.#####.#X##
+#....##.#..#
+#.###T#.#T##
+#.#T###....#
+#.#.#.####.#
+#...#......#
+###X######S#
+############
+
+
+Mapa de pasos:
+############
+#911106#00000#
+###6#00##00#
+#667#000#00#
+#5#####0####
+#6464##0#00#
+#5###0#0#0##
+#5#4###0000#
+#4#6#0####0#
+#444#000000#
+##########0#
+############
+
+
+Tesoros_totales: 4
+Tesoros_encontrados: 1
+
+Posiciones de tesoros encontrados:
+[(7, 3)]
+
+Resultados: 
+Only 1 out of 4 were found
